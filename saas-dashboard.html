@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Dashboard | Analytics</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="saas.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Sidebar -->
+    <aside class="sidebar glass" id="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo text-gradient">DataFlow.</a>
+            <button class="close-sidebar-btn d-none">
+                <i class='bx bx-x'></i>
+            </button>
+        </div>
+
+        <div class="sidebar-menu">
+            <ul class="menu-list">
+                <li class="menu-title">Main</li>
+                <li>
+                    <a href="#" class="menu-link active">
+                        <i class='bx bxs-dashboard'></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="menu-link">
+                        <i class='bx bx-bar-chart-alt-2'></i>
+                        <span>Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="menu-link">
+                        <i class='bx bx-wallet'></i>
+                        <span>Finance</span>
+                    </a>
+                </li>
+
+                <li class="menu-title">Tools</li>
+                <li>
+                    <a href="#" class="menu-link">
+                        <i class='bx bx-message-square-detail'></i>
+                        <span>Messages</span>
+                        <span class="badge">4</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="menu-link">
+                        <i class='bx bx-cog'></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="sidebar-user glass">
+            <img src="assets/profile.png" alt="User">
+            <div class="user-info">
+                <h4>Alex Designer</h4>
+                <p>Admin</p>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Topbar -->
+        <header class="topbar glass">
+            <div class="topbar-left">
+                <button class="menu-toggle">
+                    <i class='bx bx-menu'></i>
+                </button>
+                <div class="search-bar glass">
+                    <i class='bx bx-search'></i>
+                    <input type="text" placeholder="Search analytics...">
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <div class="notifications-wrapper" style="position: relative;">
+                    <button class="icon-btn glass" id="notifBtn">
+                        <i class='bx bx-bell'></i>
+                        <span class="indicator"></span>
+                    </button>
+                    <!-- Notification Dropdown -->
+                    <div class="notif-dropdown glass" id="notifDropdown">
+                        <div class="notif-header">
+                            <h4>Notifications</h4>
+                            <a href="#" class="text-gradient" style="font-size: 0.8rem;">Mark all read</a>
+                        </div>
+                        <div class="notif-list">
+                            <div class="notif-item">
+                                <div class="notif-icon highlight-cyan"><i class='bx bx-check-circle'></i></div>
+                                <div class="notif-text">
+                                    <p>System update completed successfully.</p>
+                                    <span>2 mins ago</span>
+                                </div>
+                            </div>
+                            <div class="notif-item">
+                                <div class="notif-icon highlight-purple"><i class='bx bx-user-plus'></i></div>
+                                <div class="notif-text">
+                                    <p>New user registered: Sarah Johnson.</p>
+                                    <span>1 hour ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="index.html" class="btn btn-outline sm" style="border-radius: 8px;">Back to Portfolio</a>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-container">
+            <div class="page-header">
+                <div>
+                    <h1 class="page-title">Welcome back, Alex 👋</h1>
+                    <p class="page-desc">Here is what's happening with your projects today.</p>
+                </div>
+                <button class="btn btn-primary sm" style="border-radius: 8px;">
+                    <i class='bx bx-download'></i> Export Report
+                </button>
+            </div>
+
+            <!-- KPI Cards -->
+            <div class="kpi-grid">
+                <div class="kpi-card glass">
+                    <div class="kpi-header">
+                        <div class="kpi-icon highlight-blue">
+                            <i class='bx bx-dollar'></i>
+                        </div>
+                        <span class="trend positive"><i class='bx bx-trending-up'></i> 12.5%</span>
+                    </div>
+                    <div class="kpi-body">
+                        <h3>$24,500</h3>
+                        <p>Total Revenue</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card glass">
+                    <div class="kpi-header">
+                        <div class="kpi-icon highlight-purple">
+                            <i class='bx bx-group'></i>
+                        </div>
+                        <span class="trend positive"><i class='bx bx-trending-up'></i> 8.2%</span>
+                    </div>
+                    <div class="kpi-body">
+                        <h3>1,432</h3>
+                        <p>Active Users</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card glass">
+                    <div class="kpi-header">
+                        <div class="kpi-icon highlight-cyan">
+                            <i class='bx bx-mouse'></i>
+                        </div>
+                        <span class="trend negative"><i class='bx bx-trending-down'></i> 2.1%</span>
+                    </div>
+                    <div class="kpi-body">
+                        <h3>84.2%</h3>
+                        <p>Conversion Rate</p>
+                    </div>
+                </div>
+
+                <div class="kpi-card glass">
+                    <div class="kpi-header">
+                        <div class="kpi-icon highlight-pink">
+                            <i class='bx bx-timer'></i>
+                        </div>
+                        <span class="trend positive"><i class='bx bx-trending-up'></i> 4.3%</span>
+                    </div>
+                    <div class="kpi-body">
+                        <h3>2m 45s</h3>
+                        <p>Avg. Session Time</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="charts-grid">
+                <div class="chart-card glass span-2">
+                    <div class="chart-header">
+                        <h3>Revenue Overview</h3>
+                        <select class="glass-select">
+                            <option>Last 7 Days</option>
+                            <option>This Month</option>
+                            <option>This Year</option>
+                        </select>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card glass">
+                    <div class="chart-header">
+                        <h3>Traffic Sources</h3>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="trafficChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Transactions Table -->
+            <div class="table-card glass">
+                <div class="table-header">
+                    <h3>Recent Transactions</h3>
+                    <button class="btn btn-outline sm" style="border-radius: 8px;">View All</button>
+                </div>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Transaction ID</th>
+                                <th>Customer</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#TRX-9482</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="assets/avatar1.png" alt="Avatar">
+                                        <span>Michael Brown</span>
+                                    </div>
+                                </td>
+                                <td>Oct 24, 2026</td>
+                                <td>$1,250.00</td>
+                                <td><span class="status-badge success">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>#TRX-9481</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar-placeholder">SJ</div>
+                                        <span>Sarah Johnson</span>
+                                    </div>
+                                </td>
+                                <td>Oct 23, 2026</td>
+                                <td>$850.00</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>#TRX-9480</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="assets/avatar2.png" alt="Avatar">
+                                        <span>Emma Wilson</span>
+                                    </div>
+                                </td>
+                                <td>Oct 22, 2026</td>
+                                <td>$2,400.00</td>
+                                <td><span class="status-badge success">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>#TRX-9479</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <div class="avatar-placeholder">DJ</div>
+                                        <span>David Jones</span>
+                                    </div>
+                                </td>
+                                <td>Oct 21, 2026</td>
+                                <td>$420.00</td>
+                                <td><span class="status-badge failed">Failed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="saas.js"></script>
+</body>
+
+</html>

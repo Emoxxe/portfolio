@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future AI Toolkit | Next-Gen AI Platform</title>
+    <!-- Fonts: Inter for clean tech vibe -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="ai-toolkit.css"> <!-- Specific AI SaaS styles -->
+</head>
+
+<body class="ai-theme">
+
+    <div class="ambient-bg">
+        <div class="orb orb-purple"></div>
+        <div class="orb orb-cyan"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header ai-header" id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo flex items-center gap-2">
+                <i class='bx bx-brain gradient-text'></i> FutureAI
+            </a>
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#tools" class="nav-link">Tools</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#" class="nav-link">Docs</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-glass sm hidden-mobile">Sign In</a>
+                <a href="#pricing" class="btn btn-gradient sm">Start Free Trial</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero ai-hero text-center relative" id="hero">
+            <div class="container hero-content relative z-10 fade-up">
+                <div class="badge-pill mb-6 mx-auto glass-panel">
+                    <span class="gradient-text font-bold">New</span> FutureAI v4.0 is now live <i
+                        class='bx bx-right-arrow-alt'></i>
+                </div>
+
+                <h1 class="hero-title font-extrabold display-3 mb-4">
+                    Build Intelligence.<br>
+                    <span class="gradient-text">Faster Than Ever.</span>
+                </h1>
+
+                <p class="hero-desc mx-auto text-secondary text-lg mb-8 max-w-2xl">
+                    A powerful natural language AI platform for developers, creators, and businesses to build smarter
+                    applications, automate workflows, and unlock productivity.
+                </p>
+
+                <div class="hero-btns flex justify-center gap-4">
+                    <a href="#pricing" class="btn btn-gradient btn-lg">Start Free Trial</a>
+                    <a href="#dashboard" class="btn btn-glass btn-lg"><i class='bx bx-play-circle'></i> View Demo</a>
+                </div>
+            </div>
+
+            <!-- Dashboard Preview UI Mockup within Hero -->
+            <div class="container mt-16 dashboard-preview-wrapper fade-up" style="animation-delay: 0.3s;"
+                id="dashboard">
+                <div class="dashboard-mockup glass-panel-heavy">
+                    <div class="mockup-header flex justify-between items-center border-b">
+                        <div class="window-controls flex gap-2">
+                            <span class="control red"></span>
+                            <span class="control yellow"></span>
+                            <span class="control green"></span>
+                        </div>
+                        <div class="mockup-tabs flex gap-4 text-sm text-secondary">
+                            <span class="active" data-target="panel-chat">AI Chat</span>
+                            <span data-target="panel-analytics">Analytics</span>
+                            <span data-target="panel-data">Data Sources</span>
+                        </div>
+                        <div class="mockup-user">
+                            <img src="https://ui-avatars.com/api/?name=User&background=8a2be2&color=fff" alt="User"
+                                class="w-6 h-6 rounded-full">
+                        </div>
+                    </div>
+
+                    <div class="mockup-body flex">
+                        <div class="mockup-sidebar border-r p-4 hidden-mobile">
+                            <div class="sidebar-item active"><i class='bx bx-message-square-dots'></i> Chats</div>
+                            <div class="sidebar-item"><i class='bx bx-code-alt'></i> Code Copilot</div>
+                            <div class="sidebar-item"><i class='bx bx-image-alt'></i> Generate Image</div>
+                            <div class="sidebar-item"><i class='bx bx-bar-chart-alt-2'></i> Usage</div>
+                        </div>
+
+                        <div class="mockup-main flex-1 p-6 relative">
+                            <!-- AI Chat Panel (Active by default) -->
+                            <div id="panel-chat" class="mockup-panel active h-full flex flex-col gap-4">
+                                <div class="chat-area flex flex-col gap-4">
+                                    <div class="message user-msg glass-subtle self-end">
+                                        Analyze our Q3 user retention data and write a python script to visualize the
+                                        drop-off points.
+                                    </div>
+                                    <div class="message ai-msg glass-panel self-start">
+                                        <div class="flex items-center gap-2 mb-2 font-bold gradient-text text-sm">
+                                            <i class='bx bx-brain'></i> FutureAI
+                                        </div>
+                                        <p class="mb-3 text-sm">I've analyzed the Q3 dataset. The largest drop-off (42%)
+                                            occurs at the onboarding stage (Day 2). Here is a Python script using
+                                            `matplotlib` and `pandas` to visualize this funnel:</p>
+                                        <div class="code-block bg-darker rounded p-3 text-xs font-mono text-cyan">
+                                            import pandas as pd<br>
+                                            import matplotlib.pyplot as plt<br>
+                                            <br>
+                                            # Load Q3 data<br>
+                                            df = pd.read_csv('q3_retention.csv')<br>
+                                            df.plot.bar(x='Stage', y='Dropoff %')<br>
+                                            plt.show()
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Input Area -->
+                                <div
+                                    class="mockup-input absolute bottom-6 left-6 right-6 glass-panel flex items-center px-4 py-2 mt-auto">
+                                    <i class='bx bx-plus text-secondary text-xl'></i>
+                                    <input type="text" placeholder="Message FutureAI..."
+                                        class="bg-transparent border-none flex-1 mx-3 text-white outline-none">
+                                    <button class="btn-icon"><i
+                                            class='bx bx-send text-secondary hover-white'></i></button>
+                                </div>
+                            </div>
+
+                            <!-- Analytics Panel -->
+                            <div id="panel-analytics"
+                                class="mockup-panel hidden h-full flex flex-col items-center justify-center text-center">
+                                <i class='bx bx-line-chart text-6xl gradient-text mb-4'></i>
+                                <h3 class="text-xl font-bold text-white mb-2">Real-time Analytics</h3>
+                                <p class="text-secondary text-sm max-w-xs">Monitor token usage, latency metrics, and API
+                                    request volume across all your deployed models.</p>
+                                <div class="w-full flex justify-between mt-8 gap-4 px-8">
+                                    <div class="bg-darker p-4 rounded flex-1 border border-gray-800">
+                                        <div class="text-xs text-secondary mb-1">Tokens Used</div>
+                                        <div class="text-xl font-bold text-white">1.2M</div>
+                                    </div>
+                                    <div class="bg-darker p-4 rounded flex-1 border border-gray-800">
+                                        <div class="text-xs text-secondary mb-1">Avg Latency</div>
+                                        <div class="text-xl font-bold text-success">42ms</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Data Sources Panel -->
+                            <div id="panel-data" class="mockup-panel hidden h-full flex flex-col">
+                                <h3 class="text-lg font-bold text-white mb-4">Connected Data Sources</h3>
+                                <div class="flex flex-col gap-3">
+                                    <div class="flex items-center justify-between glass-subtle p-3 rounded">
+                                        <div class="flex items-center gap-3">
+                                            <i class='bx bxl-postgresql text-blue-400 text-xl'></i>
+                                            <span class="text-sm text-white">Production DB (PostgreSQL)</span>
+                                        </div>
+                                        <span
+                                            class="badge-pill bg-success bg-opacity-20 text-success text-xs py-1">Synced</span>
+                                    </div>
+                                    <div class="flex items-center justify-between glass-subtle p-3 rounded">
+                                        <div class="flex items-center gap-3">
+                                            <i class='bx bxl-aws text-orange-400 text-xl'></i>
+                                            <span class="text-sm text-white">S3 Document Bucket</span>
+                                        </div>
+                                        <span
+                                            class="badge-pill bg-success bg-opacity-20 text-success text-xs py-1">Synced</span>
+                                    </div>
+                                    <div
+                                        class="flex items-center justify-between border border-dashed border-gray-700 p-3 rounded cursor-pointer hover:border-purple-400 transition">
+                                        <div class="flex items-center gap-3 text-secondary mx-auto">
+                                            <i class='bx bx-plus'></i> Connect New Source
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="section features" id="features">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="gradient-text font-bold uppercase tracking-widest text-sm">Capabilities</span>
+                    <h2 class="text-3xl font-bold mt-2 mb-10">Everything you need to scale AI.</h2>
+                </div>
+
+                <div class="features-grid grid md-cols-3 gap-6">
+                    <div class="feature-card glass-panel reveal-up">
+                        <div class="icon-box gradient-bg mb-4"><i class='bx bx-bot'></i></div>
+                        <h3 class="text-xl font-bold mb-2">AI Chat Assistant</h3>
+                        <p class="text-secondary text-sm">Deploy conversational agents that understand context, nuance,
+                            and logic instantly.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal-up" style="transition-delay: 100ms;">
+                        <div class="icon-box gradient-bg mb-4"><i class='bx bx-text'></i></div>
+                        <h3 class="text-xl font-bold mb-2">Natural Language Processing</h3>
+                        <p class="text-secondary text-sm">Advanced sentiment analysis, entity extraction, and
+                            multi-language translation at scale.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal-up" style="transition-delay: 200ms;">
+                        <div class="icon-box gradient-bg mb-4"><i class='bx bx-pen'></i></div>
+                        <h3 class="text-xl font-bold mb-2">AI Content Generation</h3>
+                        <p class="text-secondary text-sm">Generate articles, marketing copy, and documentation in
+                            seconds.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal-up" style="transition-delay: 0ms;">
+                        <div class="icon-box gradient-bg mb-4"><i class='bx bx-code-curly'></i></div>
+                        <h3 class="text-xl font-bold mb-2">API Integration</h3>
+                        <p class="text-secondary text-sm">RESTful and GraphQL APIs designed specifically for developers.
+                            Less than 50ms latency.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal-up" style="transition-delay: 100ms;">
+                        <div class="icon-box gradient-bg mb-4"><i class='bx bx-git-merge'></i></div>
+                        <h3 class="text-xl font-bold mb-2">Workflow Automation</h3>
+                        <p class="text-secondary text-sm">Connect your database to our LLM to trigger customized,
+                            programmatic actions automatically.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal-up" style="transition-delay: 200ms;">
+                        <div class="icon-box gradient-bg mb-4"><i class='bx bx-lock-alt'></i></div>
+                        <h3 class="text-xl font-bold mb-2">Enterprise Security</h3>
+                        <p class="text-secondary text-sm">SOC2 compliant data masking ensures your proprietary data
+                            never trains our base models.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools / Specific Visualizer -->
+        <section class="section tools border-t-subtle" id="tools">
+            <div class="container flex md-flex-row flex-col items-center gap-12">
+                <div class="tools-text flex-1 reveal-left">
+                    <h2 class="text-3xl font-bold mb-4">Dedicated AI Tools for Every Team.</h2>
+                    <p class="text-secondary mb-6">Whether you are writing code, designing interfaces, or analyzing big
+                        data, FutureAI provides specialized toolsets engineered for your specific domain.</p>
+
+                    <div class="tool-list flex flex-col gap-4">
+                        <div class="tool-item flex items-center gap-3">
+                            <i class='bx bxs-check-circle gradient-text text-xl'></i>
+                            <span class="font-medium">Code Assistant for Developers</span>
+                        </div>
+                        <div class="tool-item flex items-center gap-3">
+                            <i class='bx bxs-check-circle gradient-text text-xl'></i>
+                            <span class="font-medium">Text Generator for Marketers</span>
+                        </div>
+                        <div class="tool-item flex items-center gap-3">
+                            <i class='bx bxs-check-circle gradient-text text-xl'></i>
+                            <span class="font-medium">Data Analyzer for Analysts</span>
+                        </div>
+                        <div class="tool-item flex items-center gap-3">
+                            <i class='bx bxs-check-circle gradient-text text-xl'></i>
+                            <span class="font-medium">Image Generator for Designers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tools-visual flex-1 reveal-right relative">
+                    <!-- A cluster of floating UI elements -->
+                    <div class="glass-panel floating-card absolute right-0 top-0 z-20 p-4 border-gradient">
+                        <div class="flex items-center gap-3 mb-2">
+                            <i class='bx bx-code text-cyan text-xl'></i> <span class="text-sm font-bold">Code
+                                Autocomplete</span>
+                        </div>
+                        <div class="bg-darker h-2 w-32 rounded mb-2"></div>
+                        <div class="gradient-bg h-2 w-24 rounded"></div>
+                    </div>
+
+                    <div
+                        class="glass-panel floating-card absolute left-0 bottom-10 z-10 p-4 border-gradient animation-delay-2">
+                        <div class="flex items-center gap-3 mb-2">
+                            <i class='bx bx-image text-purple text-xl'></i> <span class="text-sm font-bold">Image
+                                Gen</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                            class="rounded w-full h-24 object-cover" alt="AI abstract">
+                    </div>
+
+                    <div
+                        class="glass-panel-heavy central-orb relative z-0 flex items-center justify-center p-8 mx-auto w-64 h-64 rounded-full border border-gray-800">
+                        <i class='bx bx-brain text-6xl gradient-text'></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="section pricing text-center" id="pricing">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="gradient-text font-bold uppercase tracking-widest text-sm">Pricing</span>
+                    <h2 class="text-3xl font-bold mt-2 mb-10">Simple, transparent pricing.</h2>
+                </div>
+
+                <div class="pricing-grid grid md-cols-3 gap-8 max-w-5xl mx-auto">
+                    <!-- Free Plan -->
+                    <div class="pricing-card glass-panel reveal-up flex flex-col items-center">
+                        <h3 class="text-xl font-medium mb-1">Hobby</h3>
+                        <p class="text-secondary text-sm mb-4">Perfect for exploring AI.</p>
+                        <div class="price text-4xl font-bold mb-6">$0<span
+                                class="text-sm text-secondary font-normal">/mo</span></div>
+
+                        <ul class="features-list text-left w-full mb-8 text-sm text-secondary flex flex-col gap-3">
+                            <li><i class='bx bx-check text-success'></i> 1,000 API Requests/mo</li>
+                            <li><i class='bx bx-check text-success'></i> Standard Base Models</li>
+                            <li><i class='bx bx-check text-success'></i> Community Support</li>
+                            <li class="opacity-50"><i class='bx bx-x'></i> Fine-tuning</li>
+                        </ul>
+                        <button class="btn btn-outline w-full mt-auto">Get Started</button>
+                    </div>
+
+                    <!-- Pro Plan -->
+                    <div class="pricing-card glass-panel reveal-up relative transform md:-translate-y-4 border-gradient flex flex-col items-center shadow-purple"
+                        style="transition-delay: 100ms;">
+                        <span
+                            class="popular-badge absolute top-0 transform -translate-y-1/2 gradient-bg px-3 py-1 rounded-full text-xs font-bold shadow-lg text-white">Most
+                            Popular</span>
+                        <h3 class="text-xl font-medium mb-1 text-white">Pro</h3>
+                        <p class="text-white text-sm mb-4">For power users and startups.</p>
+                        <div class="price text-4xl font-bold mb-6 text-white">$29<span
+                                class="text-sm text-white opacity-80 font-normal">/mo</span></div>
+
+                        <ul class="features-list text-left w-full mb-8 text-sm text-white flex flex-col gap-3">
+                            <li><i class='bx bx-check text-white font-bold'></i> 100,000 API Requests/mo</li>
+                            <li><i class='bx bx-check text-white font-bold'></i> FutureAI-4 Turbo Access</li>
+                            <li><i class='bx bx-check text-white font-bold'></i> Custom Fine-tuning</li>
+                            <li><i class='bx bx-check text-white font-bold'></i> Priority Email Support</li>
+                        </ul>
+                        <button class="btn btn-gradient w-full mt-auto text-white">Start 14-Day Trial</button>
+                    </div>
+
+                    <!-- Enterprise Plan -->
+                    <div class="pricing-card glass-panel reveal-up flex flex-col items-center"
+                        style="transition-delay: 200ms;">
+                        <h3 class="text-xl font-medium mb-1">Enterprise</h3>
+                        <p class="text-secondary text-sm mb-4">For large scale operations.</p>
+                        <div class="price text-4xl font-bold mb-6">Custom</div>
+
+                        <ul class="features-list text-left w-full mb-8 text-sm text-secondary flex flex-col gap-3">
+                            <li><i class='bx bx-check text-success'></i> Unlimited API Requests</li>
+                            <li><i class='bx bx-check text-success'></i> Dedicated Infrastructure</li>
+                            <li><i class='bx bx-check text-success'></i> On-Premise Deployment</li>
+                            <li><i class='bx bx-check text-success'></i> 24/7 Dedicated Succes Rep</li>
+                        </ul>
+                        <button class="btn btn-outline w-full mt-auto">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section testimonials border-t-subtle text-center">
+            <div class="container reveal">
+                <h2 class="text-2xl font-bold mb-10">Trusted by modern teams</h2>
+
+                <div
+                    class="testimonial-card glass-panel-heavy max-w-4xl mx-auto p-10 md:p-14 relative mt-16 shadow-purple">
+                    <i class='bx bxs-quote-left absolute -top-8 left-10 text-6xl text-purple opacity-20'></i>
+                    <p class="text-xl md:text-2xl font-light leading-relaxed mb-10 text-white italic">"FutureAI's API
+                        integration was seamless. We deployed a custom reasoning agent to our platform in less than a
+                        week, reducing our support tickets by 65%. The speed of the Turbo models is unmatched."</p>
+
+                    <div class="client flex items-center justify-center gap-4">
+                        <img src="https://ui-avatars.com/api/?name=Alex+D&background=8a2be2&color=fff&size=128"
+                            alt="Client" class="w-14 h-14 rounded-full border-2 border-purple">
+                        <div class="text-left">
+                            <div class="font-bold text-white text-lg">Alex D.</div>
+                            <div class="text-sm text-cyan">CTO at TechFlow</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating AI Chat Widget -->
+    <div id="ai-chat-widget" class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+
+        <!-- Chat Interface (Hidden by Default) -->
+        <div id="ai-chat-interface"
+            class="glass-panel-heavy w-80 mb-4 rounded-xl flex flex-col overflow-hidden transition-all duration-300 transform scale-95 opacity-0 pointer-events-none"
+            style="height: 400px; transform-origin: bottom right;">
+
+            <!-- Header -->
+            <div class="bg-darker p-4 flex justify-between items-center border-b border-gray-800">
+                <div class="flex items-center gap-2">
+                    <i class='bx bx-brain gradient-text text-xl'></i>
+                    <span class="font-bold text-white">FutureAI Assistant</span>
+                </div>
+                <button id="close-chat-btn" class="text-secondary hover-white transition"><i
+                        class='bx bx-x text-xl'></i></button>
+            </div>
+
+            <!-- Messages Area -->
+            <div id="ai-messages-container" class="flex-1 p-4 overflow-y-auto flex flex-col gap-3">
+                <div class="message ai-msg glass-subtle self-start text-sm p-3 rounded-lg border border-gray-800">
+                    Hello! I'm the FutureAI assistant. How can I help you build smarter applications today?
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="p-3 bg-darker border-t border-gray-800 flex items-center gap-2">
+                <input type="text" id="ai-chat-input" placeholder="Ask me anything..."
+                    class="bg-transparent border-none flex-1 text-sm text-white outline-none px-2">
+                <button id="ai-send-btn"
+                    class="btn-gradient w-8 h-8 rounded flex items-center justify-center p-0 flex-shrink-0">
+                    <i class='bx bx-send text-white text-xs'></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Chat Toggle Button -->
+        <button id="ai-chat-toggle"
+            class="btn-gradient w-14 h-14 rounded-full flex items-center justify-center shadow-purple hover:scale-110 transition-transform">
+            <i class='bx bx-bot text-2xl text-white'></i>
+        </button>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="ai-footer border-t-subtle pt-12 pb-6 text-sm text-secondary">
+        <div class="container grid md-cols-4 gap-8 mb-8">
+            <div class="col-span-1">
+                <a href="index.html" class="logo flex items-center gap-2 text-white font-bold mb-4">
+                    <i class='bx bx-brain gradient-text'></i> FutureAI
+                </a>
+                <p>Building the cognitive infrastructure for tomorrow's applications.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-3">Product</h4>
+                <ul class="flex flex-col gap-2">
+                    <li><a href="#" class="hover-white">Chat Assistant</a></li>
+                    <li><a href="#" class="hover-white">API Docs</a></li>
+                    <li><a href="#" class="hover-white">Pricing</a></li>
+                    <li><a href="#" class="hover-white">Playground</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-3">Company</h4>
+                <ul class="flex flex-col gap-2">
+                    <li><a href="#" class="hover-white">About Us</a></li>
+                    <li><a href="#" class="hover-white">Blog</a></li>
+                    <li><a href="#" class="hover-white">Careers</a></li>
+                    <li><a href="#" class="hover-white">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-3">Legal</h4>
+                <ul class="flex flex-col gap-2">
+                    <li><a href="#" class="hover-white">Privacy Policy</a></li>
+                    <li><a href="#" class="hover-white">Terms of Service</a></li>
+                    <li><a href="#" class="hover-white">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container flex justify-between items-center border-t border-gray-800 pt-6">
+            <p>&copy; 2026 FutureAI Inc. A Portfolio Project.</p>
+            <div class="socials flex gap-4 text-xl">
+                <a href="#" class="hover-white"><i class='bx bxl-twitter'></i></a>
+                <a href="#" class="hover-white"><i class='bx bxl-github'></i></a>
+                <a href="#" class="hover-white"><i class='bx bxl-discord-alt'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Use common script for observer functionality if applicable -->
+    <script src="ai-toolkit.js"></script>
+</body>
+
+</html>

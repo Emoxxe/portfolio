@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of a Product Designer & Developer">
+    <title>Product Designer & Developer Portfolio</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Boxicons for standard icons if needed -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">Portfolio.</a>
+            <nav class="nav">
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#tools" class="nav-link">Tools</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="btn btn-primary sm">Let's Talk</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class='bx bx-menu'></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+        <div class="container hero-container grid-2">
+            <div class="hero-content reveal">
+                <h1 class="hero-title">Transforming Your Ideas Into <span class="text-gradient">Reality</span></h1>
+                <p class="hero-desc">I design intuitive and engaging user experiences that help businesses grow and
+                    stand out in the digital landscape.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                    <a href="#work" class="btn btn-outline">View Work</a>
+                </div>
+            </div>
+            <div class="hero-image reveal-right">
+                <div class="image-wrapper glass">
+                    <img src="assets/profile.png" alt="Product Designer">
+                    <div class="floating-badge top-left">
+                        <i class='bx bx-code-alt'></i> Developer
+                    </div>
+                    <div class="floating-badge bottom-right">
+                        <i class='bx bx-palette'></i> Designer
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats border-top border-bottom" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item reveal-fade" style="--delay: 0.1s">
+                    <h2 class="stat-number">12+</h2>
+                    <p class="stat-text">Years Experience</p>
+                </div>
+                <div class="stat-item reveal-fade" style="--delay: 0.2s">
+                    <h2 class="stat-number">46+</h2>
+                    <p class="stat-text">Projects Completed</p>
+                </div>
+                <div class="stat-item reveal-fade" style="--delay: 0.3s">
+                    <h2 class="stat-number">20+</h2>
+                    <p class="stat-text">Worldwide Clients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work / Projects Section -->
+    <section class="work section" id="work">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-subtitle">A selection of my best projects in product design and development.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card glass reveal-up" style="--delay: 0.1s">
+                    <div class="project-image">
+                        <img src="assets/saas.png" alt="SaaS Template">
+                        <div class="project-overlay">
+                            <a href="saas-dashboard.html" class="view-btn"><i class='bx bx-link-external'></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">UI/UX Design . Development</span>
+                        <h3 class="project-title">SaaS Dashboard Template</h3>
+                        <p class="project-desc">A comprehensive analytics dashboard with modern data visualization.</p>
+                    </div>
+                </article>
+                <!-- Project 2 -->
+                <article class="project-card glass reveal-up" style="--delay: 0.2s">
+                    <div class="project-image">
+                        <img src="assets/real_estate.png" alt="Real Estate Template">
+                        <div class="project-overlay">
+                            <a href="real-estate.html" class="view-btn"><i class='bx bx-link-external'></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Web Applications</span>
+                        <h3 class="project-title">Premium Real Estate App</h3>
+                        <p class="project-desc">Luxurious platform connects high-end buyers with minimal geometric
+                            properties.</p>
+                    </div>
+                </article>
+                <!-- Project 3 -->
+                <article class="project-card glass reveal-up" style="--delay: 0.3s">
+                    <div class="project-image">
+                        <img src="assets/ai.png" alt="AI SaaS Template">
+                        <div class="project-overlay">
+                            <a href="ai-toolkit.html" class="view-btn"><i class='bx bx-link-external'></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Artificial Intelligence</span>
+                        <h3 class="project-title">Future AI Toolkit SaaS</h3>
+                        <p class="project-desc">Sleek, minimal interface for a powerful natural language AI platform.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="tools section border-top" id="tools">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Tools & Technologies</h2>
+                <p class="section-subtitle">The software and frameworks I use to bring ideas to life.</p>
+            </div>
+            <div class="tools-container reveal">
+                <div class="tools-marquee">
+                    <div class="tools-track">
+                        <!-- Duplicated for seamless scrolling -->
+                        <div class="tool-item glass"><i class='bx bxl-figma'></i> Figma</div>
+                        <div class="tool-item glass"><i class='bx bxl-react'></i> React</div>
+                        <div class="tool-item glass"><i class='bx bxl-javascript'></i> JavaScript</div>
+                        <div class="tool-item glass"><i class='bx bxl-tailwind-css'></i> Tailwind/CSS</div>
+                        <div class="tool-item glass"><i class='bx bxl-stripe'></i> Stripe</div>
+                        <div class="tool-item glass"><i class='bx bx-bot'></i> AI Tools</div>
+                        <div class="tool-item glass"><i class='bx bxl-github'></i> Git Hub</div>
+                        <div class="tool-item glass"><i class='bx bxl-nodejs'></i> Node.js</div>
+                        <!-- Duplicates -->
+                        <div class="tool-item glass"><i class='bx bxl-figma'></i> Figma</div>
+                        <div class="tool-item glass"><i class='bx bxl-react'></i> React</div>
+                        <div class="tool-item glass"><i class='bx bxl-javascript'></i> JavaScript</div>
+                        <div class="tool-item glass"><i class='bx bxl-tailwind-css'></i> Tailwind/CSS</div>
+                        <div class="tool-item glass"><i class='bx bxl-stripe'></i> Stripe</div>
+                        <div class="tool-item glass"><i class='bx bx-bot'></i> AI Tools</div>
+                        <div class="tool-item glass"><i class='bx bxl-github'></i> Git Hub</div>
+                        <div class="tool-item glass"><i class='bx bxl-nodejs'></i> Node.js</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Flow Section -->
+    <section class="data-flow section border-top" id="data-flow">
+        <div class="container text-center">
+            <div class="section-header reveal">
+                <h2 class="section-title">The Anatomy of a Request</h2>
+                <p class="section-subtitle mx-auto">Visualizing how data moves securely and efficiently through a modern
+                    web application lifecycle.</p>
+            </div>
+
+            <div class="flow-container reveal-up">
+                <!-- Step 1 -->
+                <div class="flow-node">
+                    <div class="node-icon highlight-cyan glass"><i class='bx bx-laptop'></i></div>
+                    <div class="node-content">
+                        <h4>1. User Interaction</h4>
+                        <p>User clicks or submits data in the browser.</p>
+                    </div>
+                </div>
+                <!-- Connector -->
+                <div class="flow-connector"><i class='bx bx-right-arrow-alt'></i></div>
+
+                <!-- Step 2 -->
+                <div class="flow-node">
+                    <div class="node-icon highlight-purple glass"><i class='bx bxl-react'></i></div>
+                    <div class="node-content">
+                        <h4>2. Frontend Processing</h4>
+                        <p>React/Vue collects input and formats the request.</p>
+                    </div>
+                </div>
+                <!-- Connector -->
+                <div class="flow-connector"><i class='bx bx-right-arrow-alt'></i></div>
+
+                <!-- Step 3 -->
+                <div class="flow-node">
+                    <div class="node-icon highlight-blue glass"><i class='bx bx-cloud-upload'></i></div>
+                    <div class="node-content">
+                        <h4>3. API Request</h4>
+                        <p>A secure REST/GraphQL call is fired to the server.</p>
+                    </div>
+                </div>
+                <!-- Connector -->
+                <div class="flow-connector"><i class='bx bx-right-arrow-alt'></i></div>
+
+                <!-- Step 4 -->
+                <div class="flow-node">
+                    <div class="node-icon highlight-pink glass"><i class='bx bx-server'></i></div>
+                    <div class="node-content">
+                        <h4>4. Backend Logic</h4>
+                        <p>Node.js processes logic and validates permissions.</p>
+                    </div>
+                </div>
+                <!-- Connector -->
+                <div class="flow-connector"><i class='bx bx-right-arrow-alt'></i></div>
+
+                <!-- Step 5 -->
+                <div class="flow-node">
+                    <div class="node-icon highlight-green glass"><i class='bx bx-data'></i></div>
+                    <div class="node-content">
+                        <h4>5. Database Query</h4>
+                        <p>PostgreSQL/MongoDB stores or retrieves the data.</p>
+                    </div>
+                </div>
+                <!-- Connector -->
+                <div class="flow-connector"><i class='bx bx-right-arrow-alt'></i></div>
+
+                <!-- Step 6 -->
+                <div class="flow-node">
+                    <div class="node-icon highlight-cyan glass"><i class='bx bx-cloud-download'></i></div>
+                    <div class="node-content">
+                        <h4>6. Response Sent</h4>
+                        <p>Processed data is serialized and returned to the client.</p>
+                    </div>
+                </div>
+                <!-- Connector -->
+                <div class="flow-connector"><i class='bx bx-right-arrow-alt'></i></div>
+
+                <!-- Step 7 -->
+                <div class="flow-node">
+                    <div class="node-icon highlight-purple glass"><i class='bx bx-window-open'></i></div>
+                    <div class="node-content">
+                        <h4>7. UI Update</h4>
+                        <p>The interface re-renders to display the new state.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section border-top" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Client Feedback</h2>
+                <p class="section-subtitle">Don't just take my word for it. Here is what my clients say.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass reveal-up" style="--delay: 0.1s">
+                    <div class="rating">
+                        <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i
+                            class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                    </div>
+                    <p class="testimonial-text">"Working with them was a game changer for our startup. The redesign of
+                        our SaaS dashboard increased user retention by 40%."</p>
+                    <div class="client-info">
+                        <img src="assets/avatar1.png" alt="Client 1">
+                        <div>
+                            <h4>Michael B.</h4>
+                            <span>CEO, TechFlow</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass reveal-up" style="--delay: 0.2s">
+                    <div class="rating">
+                        <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i
+                            class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                    </div>
+                    <p class="testimonial-text">"Incredible attention to detail and flawless execution. The premium feel
+                        of our new real estate platform is exactly what we wanted."</p>
+                    <div class="client-info">
+                        <img src="assets/avatar2.png" alt="Client 2">
+                        <div>
+                            <h4>Sarah J.</h4>
+                            <span>Founder, LuxeEstates</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog section border-top" id="blog">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Latest Insights</h2>
+                <p class="section-subtitle">Thoughts on web design, process, and modern UI/UX.</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card glass reveal-up" style="--delay: 0.1s">
+                    <div class="blog-image">
+                        <img src="assets/blog1.png" alt="Modern Web Design">
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-meta">
+                            <span><i class='bx bx-calendar'></i> Oct 12, 2026</span>
+                            <span>Design</span>
+                        </div>
+                        <h3 class="blog-title"><a href="#">The Future of Minimalist Modern Web Design</a></h3>
+                        <p class="blog-desc">Exploring how glassmorphism and dark mode are reshaping the modern web
+                            aesthetic.</p>
+                    </div>
+                </article>
+                <article class="blog-card glass reveal-up" style="--delay: 0.2s">
+                    <div class="blog-image">
+                        <img src="assets/blog2.png" alt="Landing Page Optimization">
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-meta">
+                            <span><i class='bx bx-calendar'></i> Sep 28, 2026</span>
+                            <span>Strategy</span>
+                        </div>
+                        <h3 class="blog-title"><a href="#">Optimizing Landing Pages for Higher Conversions</a></h3>
+                        <p class="blog-desc">Key principles of structuring landing pages to maximize user engagement and
+                            conversions.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section border-top" id="faq">
+        <div class="container grid-2 align-start">
+            <div class="faq-header reveal">
+                <h2 class="section-title">Common Questions</h2>
+                <p class="section-subtitle">Everything you need to know about my process and services.</p>
+                <div class="contact-prompt mt-4">
+                    <p class="mb-2">Have a different question?</p>
+                    <a href="#contact" class="btn btn-outline sm mt-2">Contact Me</a>
+                </div>
+            </div>
+            <div class="faq-accordion reveal-right">
+                <div class="faq-item active glass">
+                    <button class="faq-question">
+                        <span>What services do you offer?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>I offer full-stack product design and development. This includes UI/UX design, interactive
+                            prototyping, front-end development, and complete landing page or web app creation.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass">
+                    <button class="faq-question">
+                        <span>What is your design process?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>My process typically involves: 1. Discovery & Strategy, 2. Wireframing & UX, 3. High-fidelity
+                            UI Design, 4. Interactive Prototyping, 5. Development & Hand-off.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass">
+                    <button class="faq-question">
+                        <span>How do you handle project timelines?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Timelines depend on the project scope. A standard landing page takes 1-2 weeks, while a
+                            complex SaaS dashboard might take 3-5 weeks. I always provide a clear schedule before we
+                            start.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass">
+                    <button class="faq-question">
+                        <span>Can you work with existing teams?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! I often collaborate with in-house developers or marketing teams, communicating
+                            through Slack, Notion, and GitHub to ensure seamless integration.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section border-top" id="contact">
+        <div class="container contact-container glass reveal">
+            <div class="contact-content text-center">
+                <h2 class="contact-title text-gradient">Let's Collaborate</h2>
+                <p class="contact-desc">Have a project in mind or just want to say hi? Feel free to reach out. I am
+                    currently available for new opportunities.</p>
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" class="form-input glass" required>
+                        <input type="email" placeholder="Your Email" class="form-input glass" required>
+                    </div>
+                    <textarea placeholder="Your Message" class="form-input glass" rows="4" required></textarea>
+                    <button type="submit" class="btn btn-primary w-full">Send Message <i
+                            class='bx bx-send'></i></button>
+                </form>
+                <div class="contact-direct mt-4">
+                    <p>Or email directly at: <a href="mailto:hello@portfolio.com"
+                            class="text-gradient">hello@portfolio.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer border-top">
+        <div class="container footer-container">
+            <div class="footer-logo text-gradient">Portfolio.</div>
+            <div class="footer-socials">
+                <a href="#" class="glass-icon"><i class='bx bxl-twitter'></i></a>
+                <a href="#" class="glass-icon"><i class='bx bxl-dribbble'></i></a>
+                <a href="#" class="glass-icon"><i class='bx bxl-linkedin'></i></a>
+                <a href="#" class="glass-icon"><i class='bx bxl-github'></i></a>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 Product Designer & Developer. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
